@@ -270,7 +270,7 @@ $$;
 -- *****************************************************************************
 
 -- Cortex AI機能のクロスリージョン利用を有効化(AWS JP リージョン指定)
-ALTER ACCOUNT SET CORTEX_ENABLED_CROSS_REGION = 'AWS_JP';
+ALTER ACCOUNT SET CORTEX_ENABLED_CROSS_REGION = 'ANY_REGION';
 
 -- セットアップ完了メッセージの表示
 SELECT 'Congratulations! Snowflake Intelligence セットアップは無事完了しました！' as status;
