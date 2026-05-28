@@ -1,0 +1,2 @@
+# Quickstart_Snowflake_Intelligence
+Quickstart Snowflake IntelligenceのUpdate版
